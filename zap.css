@@ -1,0 +1,49 @@
+:root {
+    --bg: rgb(255, 244, 235);
+    --clr: rgb(4, 46, 46);
+    --bg-art: rgb(143, 112, 112);
+}
+
+[data-theme="dark"] {
+  --bg: #2c2d2e;
+  --clr: #f8fafc;
+  --bg-art: #3f4246;
+}
+
+html {
+    font-family: monospace;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--clr);
+}
+
+button {
+    font-family: monospace;
+    font-size: 14px;
+    height: 48px;
+    width: 96px;
+    background-color: rgb(177, 87, 250);
+    color: white;
+}
+
+button:disabled {
+    opacity: 0.6;
+    pointer-events: none;
+    cursor: not-allowed;
+}
+
+button[type="button"] {
+    background-color: rgb(160, 136, 0);
+    color: white;
+}
+
+button[type="reset"] {
+    background-color: rgb(245, 142, 57);
+    color: white;
+}
+
+article {
+    background-color: var(--bg-art)
+}
